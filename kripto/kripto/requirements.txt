@@ -1,0 +1,12 @@
+# Core Dependencies
+Pillow>=9.0.0          # PIL - untuk manipulasi dan pemrosesan gambar
+pycryptodome>=3.15.0   # Crypto - untuk enkripsi CAST 128-bit dan PBKDF2
+opencv-python>=4.5.0  # cv2 - untuk membaca dan memproses gambar
+matplotlib>=3.5.0      # untuk visualisasi histogram dan grafik analisis
+numpy>=1.21.0          # untuk komputasi numerik dan operasi array gambar
+
+# Note: tkinter biasanya sudah terinstall dengan Python
+# Jika tkinter tidak tersedia, install dengan:
+# - Ubuntu/Debian: sudo apt-get install python3-tk
+# - Windows: biasanya sudah termasuk dengan Python
+# - macOS: biasanya sudah termasuk dengan Python
